@@ -1,0 +1,1 @@
+[https://yenloc.com](https://yenloc.com)
